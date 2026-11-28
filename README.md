@@ -12,6 +12,13 @@ This is an experiment in keeping the tooling small: a single Python file on top 
 - Accepts `-m` to switch models
 - Optionally reads a default model from `models.toml`
 
+## What's next
+
+- Council mode (parallel models → anonymized review → chairman synthesis)
+- Cleaner config (proper defaults, optional config directory)
+- Neovim pipe helpers so visual selections can go straight to virgil
+- Keep the Ralph loop as the main way the project grows itself
+
 ## Acknowledgments
 
 The external-state loop is Geoffrey Huntley’s Ralph Wiggum technique:  

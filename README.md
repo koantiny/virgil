@@ -14,10 +14,10 @@ This is an experiment in keeping the tooling small: a single Python file on top 
 
 ## Acknowledgments
 
-The loop style is taken from Geoffrey Huntley’s Ralph Wiggum technique:  
+The external-state loop is Geoffrey Huntley’s Ralph Wiggum technique:  
 https://ghuntley.com/ralph/
 
-The multi-model peer-review idea (not yet implemented here) comes from Andrej Karpathy’s LLM Council:  
+The multi-model peer-review pattern (planned) is Andrej Karpathy’s LLM Council:  
 https://github.com/karpathy/llm-council
 
 ## License

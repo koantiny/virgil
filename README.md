@@ -2,13 +2,19 @@
 
 LLM-centric development tools and techniques from the terminal.
 
-This is currently an experiment in keeping the tooling small: a lightweight markdown-driven loop (`ralph.py`) on top of LiteLLM that can edit the project itself. It is not a framework.
+This is currently an experiment in keeping the tooling small: a) a cli only version of Karpathy's Council (`council.py`), and b) a lightweight markdown-driven loop (`ralph.py`) on top of LiteLLM that can work from the council output. It is not a framework.
 
 ## What it does right now
-
+### council.py
+- Pretty much wholesale adopted from Karpathy's Council but cli only.  Still experimental but see usage examples below
+  
+### ralph.py
 - Includes a stateless `.md`-driven Ralph loop (`ralph.py`) with plan checklists, model presets, reasoning effort, diffs, and verification hooks
 - Calls a model via LiteLLM (default: configured in `models.toml`)
 - Accepts `-m` to switch models
+
+### used sequentially
+- `council.py` to generate ralph wiggum `.md` plans to feed into the `ralph.py` loop.  see examples below.
 
 ## Setup
 

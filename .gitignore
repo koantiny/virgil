@@ -20,6 +20,8 @@ ralph-session-notes.md
 /plans/*.md
 !/plans/example-*.md
 models.toml
+council.toml
+council_outputs/
 img.py
 *.swp
 *~

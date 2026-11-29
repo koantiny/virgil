@@ -76,6 +76,32 @@ python3 ralph.py -p plans/my-plan.md -m neon-high -r medium
 python3 ralph.py -p plans/my-plan.md -n 3 --allow-new
 ```
 
+## Council (`council.py`)
+
+`council.py` is experimentally functional. It runs a backend-only multi-model council using `council.toml` (copied from `council.example.toml`) and `rich`, tracks token usage and costs, saves Markdown reports to `output_dir`, and can also output a Ralph-ready plan to `ralph_output_dir`.
+
+[Check out an example summary output here!](council_summary_examples/20261129-152601-compare-sqllite-vs-duck-db-for-local-analytics.md)
+
+### Examples
+
+```bash
+# One-time setup
+pip install rich
+cp council.example.toml council.toml
+
+# Run a 3-stage council (answers -> peer ranking -> chairman synthesis)
+python3 council.py "Compare SQLite vs DuckDB for local analytics"
+
+# Run 2-stage mode (skip peer ranking)
+python3 council.py --no-ranking "Compare SQLite vs DuckDB for local analytics"
+
+# Generate both a council report and a Ralph plan file
+python3 council.py --ralph "Add a --dry-run flag to export CSV stats"
+
+# Run Ralph against the generated plan
+python3 ralph.py -p plans/<generated-plan>.md -n 3
+```
+
 ## Project layout
 
 - `ralph.py` — stateless `.md`-driven iteration loop

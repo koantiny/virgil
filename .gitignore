@@ -15,7 +15,11 @@ build/
 
 # Ralph / local
 ralph-log.md
+ralph-session-notes.md
 *.log
-
+/plans/*.md
+!/plans/example-*.md
+img.py
 *.swp
 *~
+.aider*

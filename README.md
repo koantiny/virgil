@@ -1,20 +1,18 @@
 # virgil
 
-A thin CLI for calling LLMs from the terminal.
+LLM-centric development tools and techniques from the terminal.
 
-This is an experiment in keeping the tooling small: a lightweight markdown-driven loop (`ralph.py`) on top of LiteLLM that can edit the project itself. It is not a framework.
+This is currently an experiment in keeping the tooling small: a lightweight markdown-driven loop (`ralph.py`) on top of LiteLLM that can edit the project itself. It is not a framework.
 
 ## What it does right now
 
-- Reads a prompt from a CLI argument or stdin
-- Calls a model via LiteLLM (default: configured in `models.toml`)
-- Streams the reply to stdout
-- Accepts `-m` to switch models
 - Includes a stateless `.md`-driven Ralph loop (`ralph.py`) with plan checklists, model presets, reasoning effort, diffs, and verification hooks
+- Calls a model via LiteLLM (default: configured in `models.toml`)
+- Accepts `-m` to switch models
 
 ## Setup
 
-Requires Python 3.11+ (uses stdlib `tomllib`) and `litellm`:
+Requires Python 3.11+ (uses stdlib `tomllib`) and `litellm` and is currently openrouter focused:
 
 ```bash
 pip install litellm
@@ -88,7 +86,7 @@ python3 ralph.py -p plans/my-plan.md -n 3 --allow-new
 ## What's next
 
 - Council mode (parallel models → anonymized review → chairman synthesis)
-- Cleaner config (shared `models.toml` shortcuts/presets, optional config directory)
+- Cleaner config (shortcuts/presets, optional config directory)
 - Neovim pipe helpers so visual selections can go straight to virgil
 - Keep the Ralph loop as the main way the project grows itself
 

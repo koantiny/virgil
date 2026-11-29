@@ -1,1 +1,13 @@
-default_model = "openrouter/deepseek/deepseek-v4-flash"
+# Default model & reasoning effort used by ralph.py (and default_model by virgil.py)
+# unless overridden on the CLI via -m / -r.
+default_model = "openrouter/google/gemini-4-hydrogen"
+default_reasoning_effort = "high"
+
+[models]
+# Simple string shortcut (inherits default_reasoning_effort = "high")
+hydrogen = "openrouter/google/gemini-4-hydrogen"
+
+# Table shortcuts with custom reasoning_effort per preset
+hydrogen-med = { model = "openrouter/google/gemini-4-hydrogen", reasoning_effort = "medium" }
+hydrogen-high = { model = "openrouter/google/gemini-4-hydrogen", reasoning_effort = "high" }
+neon-high = { model = "openrouter/google/gemini-4-neon", reasoning_effort = "high" }

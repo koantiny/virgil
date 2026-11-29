@@ -19,6 +19,7 @@ ralph-session-notes.md
 *.log
 /plans/*.md
 !/plans/example-*.md
+models.toml
 img.py
 *.swp
 *~

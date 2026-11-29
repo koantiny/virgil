@@ -1,0 +1,11 @@
+default_model = "openrouter/google/gemini-4-hydrogen"
+default_reasoning_effort = "high"
+
+[models]
+hydrogen = "openrouter/google/gemini-4-hydrogen"
+hydrogen-med = { model = "openrouter/google/gemini-4-hydrogen", reasoning_effort = "medium" }
+neon-high = { model = "openrouter/google/gemini-4-neon", reasoning_effort = "high" }
+
+# Optional chairman model for council.py
+# [chairman]
+# model = "openrouter/google/gemini-4-hydrogen"

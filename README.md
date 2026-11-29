@@ -80,6 +80,8 @@ python3 ralph.py -p plans/my-plan.md -n 3 --allow-new
 
 `council.py` is experimentally functional. It runs a backend-only multi-model council using `council.toml` (copied from `council.example.toml`) and `rich`, tracks token usage and costs, saves Markdown reports to `output_dir`, and can also output a Ralph-ready plan to `ralph_output_dir`.
 
+[Check out an example summary output here!](council_summary_examples/20261129-152601-compare-sqllite-vs-duck-db-for-local-analytics.md)
+
 ### Examples
 
 ```bash
